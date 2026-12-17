@@ -509,6 +509,24 @@
     "ast_hash": "d735e70068acfc7a0893ce09f6d10a9d",
     "semantic_hash": ""
   },
+  ".claude/settings.json": {
+    "mtime": 1797524363.2750573,
+    "seen": 1797524484.429739,
+    "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1797524363.2750573,
+    "seen": 1797524484.4298875,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1797524363.2750573,
+    "seen": 1797524484.4298892,
+    "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
     "mtime": 1797524337.1792574,
     "seen": 1797524354.8706484,
