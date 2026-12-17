@@ -1,0 +1,4 @@
+# Local build artifacts — regenerate with `graphify update .`
+cache/
+graph.html
+.graphify_*
